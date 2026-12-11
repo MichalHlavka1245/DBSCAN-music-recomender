@@ -201,9 +201,9 @@ def odporuc(volby):
             videne.add(kluc)
             od_interpreta[s["artists"]] = od_interpreta.get(s["artists"], 0) + 1
             odporucane.append(s)
-            if len(odporucane) == 15:
+            if len(odporucane) == 30:
                 break
-        if len(odporucane) == 15:
+        if len(odporucane) == 30:
             break
 
     return {"X": X_roj, "roje": roje, "eps": eps, "velkosti": velkosti, "kand": kand,
@@ -401,7 +401,7 @@ def spusti_okno():
     ramec_zanre.grid(row=1, column=0, columnspan=2, sticky="ew", padx=10, pady=5)
 
     # --- 10 skladieb v tabuľke ---
-    ramec_skladby = ttk.LabelFrame(okno, text="15 skladieb pre teba", padding=8)
+    ramec_skladby = ttk.LabelFrame(okno, text="30 skladieb pre teba", padding=8)
     ramec_skladby.grid(row=2, column=0, columnspan=2, sticky="nsew", padx=10, pady=5)
     tabulka = ttk.Treeview(ramec_skladby, show="headings", height=10)
     tabulka.pack(fill="both", expand=True)
